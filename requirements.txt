@@ -1,0 +1,39 @@
+# Web Framework & Server
+fastapi
+uvicorn
+pydantic
+python-dotenv
+
+# LLM & Orchestration
+langchain
+langchain-openai
+langchain-community
+langchain-google-genai
+langchain-groq
+
+
+# Database & Memory
+# langchain-postgres is the modern integration for pgvector and chat history
+langchain-postgres
+psycopg[binary,pool]
+
+# Frontend
+streamlit
+requests
+
+# Utilities
+# tiktoken helps LangChain count tokens for context window management
+tiktoken
+
+# Pinecone
+langchain-google-genai 
+langchain-pinecone
+langchain-community 
+docx2txt 
+pinecone-client
+
+
+langchain-huggingface
+sentence-transformers
+
+numpy
